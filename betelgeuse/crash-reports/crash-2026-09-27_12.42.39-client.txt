@@ -1,0 +1,86 @@
+---- Minecraft Crash Report ----
+// My bad.
+
+Time: 2026-09-27 12:42:39
+Description: Unexpected error
+
+java.lang.NoClassDefFoundError: net/minecraft/CrashReportCategory
+	at net.minecraft.CrashReport.addCategory(CrashReport.java:174)
+	at net.minecraft.client.gui.screens.Screen.fillCrashDetails(Screen.java:435)
+	at net.minecraft.client.MouseHandler.onPress(MouseHandler.java:107)
+	at net.minecraft.client.MouseHandler.lambda$5(MouseHandler.java:204)
+	at net.minecraft.util.thread.BlockableEventLoop.execute(BlockableEventLoop.java:97)
+	at net.minecraft.client.MouseHandler.lambda$1(MouseHandler.java:204)
+	at org.lwjgl.glfw.GLFWMouseButtonCallbackI.callback(GLFWMouseButtonCallbackI.java:43)
+	at org.lwjgl.system.JNI.invokeV(Native Method)
+	at org.lwjgl.glfw.GLFW.glfwPollEvents(GLFW.java:3438)
+	at com.mojang.blaze3d.systems.RenderSystem.pollEvents(RenderSystem.java:133)
+	at com.mojang.blaze3d.systems.RenderSystem.flipFrame(RenderSystem.java:150)
+	at com.mojang.blaze3d.platform.Window.updateDisplay(Window.java:298)
+	at net.minecraft.client.Minecraft.runTick(Minecraft.java:1266)
+	at net.minecraft.client.Minecraft.run(Minecraft.java:850)
+	at net.minecraft.client.main.Main.main(Main.java:240)
+	at mcp.client.Start.main(Start.java:17)
+Caused by: java.lang.ClassNotFoundException: net.minecraft.CrashReportCategory
+	at java.base/jdk.internal.loader.BuiltinClassLoader.loadClass(BuiltinClassLoader.java:641)
+	at java.base/jdk.internal.loader.ClassLoaders$AppClassLoader.loadClass(ClassLoaders.java:188)
+	at java.base/java.lang.ClassLoader.loadClass(ClassLoader.java:526)
+	... 16 more
+
+
+A detailed walkthrough of the error, its code path and all known details is as follows:
+---------------------------------------------------------------------------------------
+
+-- System Details --
+Details:
+	Minecraft Version: 1.21.4
+	Minecraft Version ID: 1.21.4
+	Operating System: Windows 10 (amd64) version 10.0
+	Java Version: 21.0.3, Eclipse Adoptium
+	Java VM Version: OpenJDK 64-Bit Server VM (mixed mode), Eclipse Adoptium
+	Memory: 450253424 bytes (429 MiB) / 969932800 bytes (925 MiB) up to 2103443456 bytes (2006 MiB)
+	CPUs: 8
+	Processor Vendor: GenuineIntel
+	Processor Name: Intel(R) Core(TM) i3-10100 CPU @ 3.60GHz
+	Identifier: Intel64 Family 6 Model 165 Stepping 3
+	Microarchitecture: Comet Lake
+	Frequency (GHz): 3.60
+	Number of physical packages: 1
+	Number of physical CPUs: 4
+	Number of logical CPUs: 8
+	Graphics card #0 name: Intel(R) UHD Graphics 630
+	Graphics card #0 vendor: Intel Corporation
+	Graphics card #0 VRAM (MiB): 1024.00
+	Graphics card #0 deviceId: VideoController1
+	Graphics card #0 versionInfo: 30.0.101.1273
+	Memory slot #0 capacity (MiB): 8192.00
+	Memory slot #0 clockSpeed (GHz): 2.67
+	Memory slot #0 type: DDR4
+	Virtual memory max (MiB): 16495.98
+	Virtual memory used (MiB): 10993.46
+	Swap memory total (MiB): 8474.56
+	Swap memory used (MiB): 0.00
+	Space in storage for jna.tmpdir (MiB): <path not set>
+	Space in storage for org.lwjgl.system.SharedLibraryExtractPath (MiB): <path not set>
+	Space in storage for io.netty.native.workdir (MiB): <path not set>
+	Space in storage for java.io.tmpdir (MiB): available: 14148.76, total: 121464.98
+	Space in storage for workdir (MiB): available: 578185.81, total: 953868.00
+	JVM Flags: 1 total; -XX:+ShowCodeDetailsInExceptionMessages
+	Launched Version: mcp
+	Backend library: LWJGL version 3.3.3+5
+	Backend API: Intel(R) UHD Graphics 630 GL version 3.2.0 - Build 30.0.101.1273, Intel
+	Window size: 2560x1377
+	GFLW Platform: win32
+	GL Caps: Using framebuffer using OpenGL 3.2
+	GL debug messages: 
+	Is Modded: Very likely; Client jar signature invalidated
+	Universe: 400921fb54442d18
+	Type: Client (map_client.txt)
+	Graphics mode: fast
+	Render Distance: 2/2 chunks
+	Resource Packs: vanilla
+	Current Language: en_us
+	Locale: ru_RU
+	System encoding: Cp1251
+	File encoding: UTF-8
+	CPU: 8x Intel(R) Core(TM) i3-10100 CPU @ 3.60GHz

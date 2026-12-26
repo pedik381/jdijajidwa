@@ -1,0 +1,102 @@
+---- Minecraft Crash Report ----
+// This doesn't make any sense!
+
+Time: 2026-08-14 17:28:07
+Description: Unexpected error
+
+java.lang.NullPointerException: Cannot invoke "betelgeise.hack.utils.font.api.msdf.FontData$AtlasData.width()" because the return value of "betelgeise.hack.utils.font.api.msdf.FontData.atlas()" is null
+	at betelgeise.hack.utils.font.api.msdf.MsdfFont$Builder.build(MsdfFont.java:151)
+	at betelgeise.hack.utils.font.FontManager.<init>(FontManager.java:46)
+	at betelgeise.hack.b.startClient(b.java:38)
+	at betelgeise.hack.b.init(b.java:28)
+	at net.minecraft.client.Minecraft.tick(Minecraft.java:1678)
+	at net.minecraft.client.Minecraft.runTick(Minecraft.java:1211)
+	at net.minecraft.client.Minecraft.run(Minecraft.java:850)
+	at net.minecraft.client.main.Main.main(Main.java:240)
+	at mcp.client.Start.main(Start.java:17)
+
+
+A detailed walkthrough of the error, its code path and all known details is as follows:
+---------------------------------------------------------------------------------------
+
+-- Head --
+Thread: Render thread
+Stacktrace:
+	at betelgeise.hack.utils.font.api.msdf.MsdfFont$Builder.build(MsdfFont.java:151)
+	at betelgeise.hack.utils.font.FontManager.<init>(FontManager.java:46)
+	at betelgeise.hack.b.startClient(b.java:38)
+	at betelgeise.hack.b.init(b.java:28)
+
+-- Uptime --
+Details:
+	JVM uptime: 11.825s
+	Wall uptime: 2.861s
+	High-res time: 2.492s
+	Client ticks: 0 ticks / 0.000s
+Stacktrace:
+	at net.minecraft.client.Minecraft.fillReport(Minecraft.java:2275)
+	at net.minecraft.client.Minecraft.emergencySaveAndCrash(Minecraft.java:914)
+	at net.minecraft.client.Minecraft.run(Minecraft.java:873)
+	at net.minecraft.client.main.Main.main(Main.java:240)
+	at mcp.client.Start.main(Start.java:17)
+
+-- Last reload --
+Details:
+	Reload number: 1
+	Reload reason: initial
+	Finished: No
+	Packs: vanilla
+
+-- System Details --
+Details:
+	Minecraft Version: 1.21.4
+	Minecraft Version ID: 1.21.4
+	Operating System: Windows 10 (amd64) version 10.0
+	Java Version: 21.0.3, Eclipse Adoptium
+	Java VM Version: OpenJDK 64-Bit Server VM (mixed mode), Eclipse Adoptium
+	Memory: 158617328 bytes (151 MiB) / 299892736 bytes (286 MiB) up to 2103443456 bytes (2006 MiB)
+	CPUs: 8
+	Processor Vendor: GenuineIntel
+	Processor Name: Intel(R) Core(TM) i3-10100 CPU @ 3.60GHz
+	Identifier: Intel64 Family 6 Model 165 Stepping 3
+	Microarchitecture: Comet Lake
+	Frequency (GHz): 3.60
+	Number of physical packages: 1
+	Number of physical CPUs: 4
+	Number of logical CPUs: 8
+	Graphics card #0 name: Intel(R) UHD Graphics 630
+	Graphics card #0 vendor: Intel Corporation
+	Graphics card #0 VRAM (MiB): 1024.00
+	Graphics card #0 deviceId: VideoController1
+	Graphics card #0 versionInfo: 30.0.101.1273
+	Memory slot #0 capacity (MiB): 8192.00
+	Memory slot #0 clockSpeed (GHz): 2.67
+	Memory slot #0 type: DDR4
+	Virtual memory max (MiB): 14421.41
+	Virtual memory used (MiB): 10932.70
+	Swap memory total (MiB): 6400.00
+	Swap memory used (MiB): 1191.64
+	Space in storage for jna.tmpdir (MiB): <path not set>
+	Space in storage for org.lwjgl.system.SharedLibraryExtractPath (MiB): <path not set>
+	Space in storage for io.netty.native.workdir (MiB): <path not set>
+	Space in storage for java.io.tmpdir (MiB): available: 4293.53, total: 121464.98
+	Space in storage for workdir (MiB): available: 579032.94, total: 953868.00
+	JVM Flags: 1 total; -XX:+ShowCodeDetailsInExceptionMessages
+	Launched Version: mcp
+	Backend library: LWJGL version 3.3.3+5
+	Backend API: Intel(R) UHD Graphics 630 GL version 3.2.0 - Build 30.0.101.1273, Intel
+	Window size: 854x480
+	GFLW Platform: win32
+	GL Caps: Using framebuffer using OpenGL 3.2
+	GL debug messages: 
+	Is Modded: Very likely; Client jar signature invalidated
+	Universe: 400921fb54442d18
+	Type: Client (map_client.txt)
+	Graphics mode: fast
+	Render Distance: 5/5 chunks
+	Resource Packs: vanilla
+	Current Language: en_us
+	Locale: ru_RU
+	System encoding: Cp1251
+	File encoding: UTF-8
+	CPU: 8x Intel(R) Core(TM) i3-10100 CPU @ 3.60GHz

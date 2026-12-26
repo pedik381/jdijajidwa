@@ -1,0 +1,35 @@
+{
+  "minecraft:recipes/misc/charcoal": {
+    "criteria": {
+      "has_log": "2026-11-13 19:26:45 +0600"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/crafting_table": {
+    "criteria": {
+      "unlock_right_away": "2026-11-13 19:23:36 +0600"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/oak_planks": {
+    "criteria": {
+      "has_logs": "2026-11-13 19:26:45 +0600"
+    },
+    "done": true
+  },
+  "minecraft:adventure/adventuring_time": {
+    "criteria": {
+      "minecraft:forest": "2026-11-13 19:26:31 +0600",
+      "minecraft:meadow": "2026-11-13 19:23:37 +0600",
+      "minecraft:plains": "2026-11-13 19:26:32 +0600"
+    },
+    "done": false
+  },
+  "minecraft:recipes/building_blocks/oak_wood": {
+    "criteria": {
+      "has_log": "2026-11-13 19:26:45 +0600"
+    },
+    "done": true
+  },
+  "DataVersion": 4189
+}

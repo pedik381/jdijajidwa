@@ -1,0 +1,86 @@
+---- Minecraft Crash Report ----
+// I bet Cylons wouldn't have this problem.
+
+Time: 2026-08-12 17:03:05
+Description: Unexpected error
+
+java.lang.NoClassDefFoundError: net/minecraft/world/entity/projectile/AbstractArrow$Pickup
+	at net.minecraft.world.entity.projectile.AbstractArrow.<init>(AbstractArrow.java:64)
+	at net.minecraft.world.entity.projectile.Arrow.<init>(Arrow.java:26)
+	at net.minecraft.world.entity.EntityType.create(EntityType.java:1102)
+	at net.minecraft.client.multiplayer.ClientPacketListener.createEntityFromPacket(ClientPacketListener.java:514)
+	at net.minecraft.client.multiplayer.ClientPacketListener.handleAddEntity(ClientPacketListener.java:492)
+	at net.minecraft.network.protocol.game.ClientboundAddEntityPacket.handle(ClientboundAddEntityPacket.java:139)
+	at net.minecraft.network.protocol.game.ClientboundAddEntityPacket.handle(ClientboundAddEntityPacket.java:1)
+	at net.minecraft.network.protocol.PacketUtils.lambda$0(PacketUtils.java:26)
+	at net.minecraft.util.thread.BlockableEventLoop.doRunTask(BlockableEventLoop.java:147)
+	at net.minecraft.util.thread.ReentrantBlockableEventLoop.doRunTask(ReentrantBlockableEventLoop.java:24)
+	at net.minecraft.util.thread.BlockableEventLoop.pollTask(BlockableEventLoop.java:121)
+	at net.minecraft.util.thread.BlockableEventLoop.runAllTasks(BlockableEventLoop.java:110)
+	at net.minecraft.client.Minecraft.runTick(Minecraft.java:1201)
+	at net.minecraft.client.Minecraft.run(Minecraft.java:848)
+	at net.minecraft.client.main.Main.main(Main.java:240)
+	at mcp.client.Start.main(Start.java:17)
+Caused by: java.lang.ClassNotFoundException: net.minecraft.world.entity.projectile.AbstractArrow$Pickup
+	at java.base/jdk.internal.loader.BuiltinClassLoader.loadClass(BuiltinClassLoader.java:641)
+	at java.base/jdk.internal.loader.ClassLoaders$AppClassLoader.loadClass(ClassLoaders.java:188)
+	at java.base/java.lang.ClassLoader.loadClass(ClassLoader.java:526)
+	... 16 more
+
+
+A detailed walkthrough of the error, its code path and all known details is as follows:
+---------------------------------------------------------------------------------------
+
+-- System Details --
+Details:
+	Minecraft Version: 1.21.4
+	Minecraft Version ID: 1.21.4
+	Operating System: Windows 10 (amd64) version 10.0
+	Java Version: 21.0.3, Eclipse Adoptium
+	Java VM Version: OpenJDK 64-Bit Server VM (mixed mode), Eclipse Adoptium
+	Memory: 238923968 bytes (227 MiB) / 549453824 bytes (524 MiB) up to 2103443456 bytes (2006 MiB)
+	CPUs: 8
+	Processor Vendor: GenuineIntel
+	Processor Name: Intel(R) Core(TM) i3-10100 CPU @ 3.60GHz
+	Identifier: Intel64 Family 6 Model 165 Stepping 3
+	Microarchitecture: Comet Lake
+	Frequency (GHz): 3.60
+	Number of physical packages: 1
+	Number of physical CPUs: 4
+	Number of logical CPUs: 8
+	Graphics card #0 name: Intel(R) UHD Graphics 630
+	Graphics card #0 vendor: Intel Corporation
+	Graphics card #0 VRAM (MiB): 1024.00
+	Graphics card #0 deviceId: VideoController1
+	Graphics card #0 versionInfo: 30.0.101.1273
+	Memory slot #0 capacity (MiB): 8192.00
+	Memory slot #0 clockSpeed (GHz): 2.67
+	Memory slot #0 type: DDR4
+	Virtual memory max (MiB): 16777.30
+	Virtual memory used (MiB): 11249.64
+	Swap memory total (MiB): 8755.89
+	Swap memory used (MiB): 1401.50
+	Space in storage for jna.tmpdir (MiB): <path not set>
+	Space in storage for org.lwjgl.system.SharedLibraryExtractPath (MiB): <path not set>
+	Space in storage for io.netty.native.workdir (MiB): <path not set>
+	Space in storage for java.io.tmpdir (MiB): available: 4044.82, total: 121464.98
+	Space in storage for workdir (MiB): available: 577147.38, total: 953868.00
+	JVM Flags: 1 total; -XX:+ShowCodeDetailsInExceptionMessages
+	Launched Version: mcp
+	Backend library: LWJGL version 3.3.3+5
+	Backend API: Intel(R) UHD Graphics 630 GL version 3.2.0 - Build 30.0.101.1273, Intel
+	Window size: 2560x1377
+	GFLW Platform: win32
+	GL Caps: Using framebuffer using OpenGL 3.2
+	GL debug messages: 
+	Is Modded: Very likely; Client jar signature invalidated
+	Universe: 400921fb54442d18
+	Type: Client (map_client.txt)
+	Graphics mode: fast
+	Render Distance: 14/14 chunks
+	Resource Packs: vanilla
+	Current Language: en_us
+	Locale: ru_RU
+	System encoding: Cp1251
+	File encoding: UTF-8
+	CPU: 8x Intel(R) Core(TM) i3-10100 CPU @ 3.60GHz

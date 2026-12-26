@@ -1,0 +1,151 @@
+---- Minecraft Crash Report ----
+// This doesn't make any sense!
+
+Time: 2026-08-25 21:42:14
+Description: Ticking entity
+
+java.lang.NoClassDefFoundError: net/minecraft/world/entity/Entity$MoveFunction
+	at net.minecraft.world.entity.Entity.positionRider(Entity.java:2100)
+	at net.minecraft.world.entity.Entity.rideTick(Entity.java:2094)
+	at net.minecraft.world.entity.LivingEntity.rideTick(LivingEntity.java:2938)
+	at net.minecraft.world.entity.player.Player.rideTick(Player.java:528)
+	at net.minecraft.client.multiplayer.ClientLevel.tickPassenger(ClientLevel.java:296)
+	at net.minecraft.client.multiplayer.ClientLevel.tickNonPassenger(ClientLevel.java:286)
+	at net.minecraft.world.level.Level.guardEntityTick(Level.java:529)
+	at net.minecraft.client.multiplayer.ClientLevel.lambda$4(ClientLevel.java:262)
+	at net.minecraft.world.level.entity.EntityTickList.forEach(EntityTickList.java:53)
+	at net.minecraft.client.multiplayer.ClientLevel.tickEntities(ClientLevel.java:260)
+	at net.minecraft.client.Minecraft.tick(Minecraft.java:1757)
+	at net.minecraft.client.Minecraft.runTick(Minecraft.java:1211)
+	at net.minecraft.client.Minecraft.run(Minecraft.java:850)
+	at net.minecraft.client.main.Main.main(Main.java:240)
+	at mcp.client.Start.main(Start.java:17)
+Caused by: java.lang.ClassNotFoundException: net.minecraft.world.entity.Entity$MoveFunction
+	at java.base/jdk.internal.loader.BuiltinClassLoader.loadClass(BuiltinClassLoader.java:641)
+	at java.base/jdk.internal.loader.ClassLoaders$AppClassLoader.loadClass(ClassLoaders.java:188)
+	at java.base/java.lang.ClassLoader.loadClass(ClassLoader.java:526)
+	... 15 more
+
+
+A detailed walkthrough of the error, its code path and all known details is as follows:
+---------------------------------------------------------------------------------------
+
+-- Head --
+Thread: Render thread
+Stacktrace:
+	at net.minecraft.world.entity.Entity.positionRider(Entity.java:2100)
+	at net.minecraft.world.entity.Entity.rideTick(Entity.java:2094)
+	at net.minecraft.world.entity.LivingEntity.rideTick(LivingEntity.java:2938)
+	at net.minecraft.world.entity.player.Player.rideTick(Player.java:528)
+	at net.minecraft.client.multiplayer.ClientLevel.tickPassenger(ClientLevel.java:296)
+	at net.minecraft.client.multiplayer.ClientLevel.tickNonPassenger(ClientLevel.java:286)
+	at net.minecraft.world.level.Level.guardEntityTick(Level.java:529)
+	at net.minecraft.client.multiplayer.ClientLevel.lambda$4(ClientLevel.java:262)
+	at net.minecraft.world.level.entity.EntityTickList.forEach(EntityTickList.java:53)
+	at net.minecraft.client.multiplayer.ClientLevel.tickEntities(ClientLevel.java:260)
+
+-- Entity being ticked --
+Details:
+	Entity Type: minecraft:text_display (net.minecraft.world.entity.Display.TextDisplay)
+	Entity ID: 90974
+	Entity Name: Text Display
+	Entity's Exact location: 4.50, 56.55, 31.43
+	Entity's Block location: World: (4,56,31), Section: (at 4,8,15 in 0,3,1; chunk contains blocks 0,-64,16 to 15,319,31), Region: (0,0; contains chunks 0,0 to 31,31, blocks 0,-64,0 to 511,319,511)
+	Entity's Momentum: 0.00, 0.00, 0.00
+	Entity's Passengers: [RemotePlayer['SanyaNice'/90917, l='ClientLevel', x=4.50, y=55.95, z=31.43]]
+	Entity's Vehicle: null
+Stacktrace:
+	at net.minecraft.world.level.Level.guardEntityTick(Level.java:529)
+	at net.minecraft.client.multiplayer.ClientLevel.lambda$4(ClientLevel.java:262)
+	at net.minecraft.world.level.entity.EntityTickList.forEach(EntityTickList.java:53)
+	at net.minecraft.client.multiplayer.ClientLevel.tickEntities(ClientLevel.java:260)
+	at net.minecraft.client.Minecraft.tick(Minecraft.java:1757)
+	at net.minecraft.client.Minecraft.runTick(Minecraft.java:1211)
+	at net.minecraft.client.Minecraft.run(Minecraft.java:850)
+	at net.minecraft.client.main.Main.main(Main.java:240)
+	at mcp.client.Start.main(Start.java:17)
+
+-- Uptime --
+Details:
+	JVM uptime: 1676.809s
+	Wall uptime: 1647.004s
+	High-res time: 1640.661s
+	Client ticks: 31656 ticks / 1582.800s
+Stacktrace:
+	at net.minecraft.client.Minecraft.fillReport(Minecraft.java:2265)
+	at net.minecraft.client.Minecraft.emergencySaveAndCrash(Minecraft.java:914)
+	at net.minecraft.client.Minecraft.run(Minecraft.java:870)
+	at net.minecraft.client.main.Main.main(Main.java:240)
+	at mcp.client.Start.main(Start.java:17)
+
+-- Affected level --
+Details:
+	All players: 27 total; [LocalPlayer['whoaua'/91135, l='ClientLevel', x=0.50, y=60.50, z=15.50], RemotePlayer['SanyaNice'/90975, l='ClientLevel', x=4.50, y=56.61, z=31.43], RemotePlayer['Sig_AoS5'/90886, l='ClientLevel', x=0.50, y=60.50, z=15.50], RemotePlayer['KLauncher_7c97bc'/90749, l='ClientLevel', x=0.50, y=60.50, z=15.50], RemotePlayer['elitapro109'/90815, l='ClientLevel', x=0.50, y=60.50, z=15.50], RemotePlayer['lis8ik'/91145, l='ClientLevel', x=0.50, y=60.70, z=15.50], RemotePlayer['BeJIoeObJIa4ko'/91070, l='ClientLevel', x=0.50, y=60.80, z=15.50], RemotePlayer['Eletric54'/91144, l='ClientLevel', x=0.61, y=60.70, z=15.12], RemotePlayer['41KaT1JL0'/91029, l='ClientLevel', x=9.30, y=60.70, z=9.51], RemotePlayer['elitapro103'/90817, l='ClientLevel', x=0.50, y=60.50, z=15.50], RemotePlayer['elitapro101'/90816, l='ClientLevel', x=0.50, y=60.50, z=15.50], RemotePlayer['cool_bee'/90750, l='ClientLevel', x=0.50, y=60.80, z=15.50], RemotePlayer['kaemor'/91051, l='ClientLevel', x=0.50, y=60.50, z=15.50], RemotePlayer['TUSxTUS'/91087, l='ClientLevel', x=0.58, y=60.20, z=11.36], RemotePlayer['Kukurihime'/91133, l='ClientLevel', x=0.50, y=60.50, z=15.50], RemotePlayer['SMVIDAX'/91143, l='ClientLevel', x=0.68, y=60.67, z=16.98], RemotePlayer['Feremi'/91146, l='ClientLevel', x=0.50, y=60.70, z=15.53], RemotePlayer['SanyaNice'/90917, l='ClientLevel', x=4.50, y=55.95, z=31.43], RemotePlayer['Larsetik_ayt'/91126, l='ClientLevel', x=0.37, y=59.00, z=24.71], RemotePlayer['igefghhj'/91139, l='ClientLevel', x=0.98, y=61.25, z=22.38], RemotePlayer['saldat_dayn'/91027, l='ClientLevel', x=7.03, y=53.00, z=36.65], RemotePlayer['artemdem4uk'/91119, l='ClientLevel', x=-0.49, y=58.00, z=26.32], RemotePlayer['deathlysad'/90881, l='ClientLevel', x=-2.40, y=60.50, z=23.83], RemotePlayer['_0_Sweettea_0_'/70122, l='ClientLevel', x=-8.38, y=61.93, z=29.60], RemotePlayer['Drell02'/91134, l='ClientLevel', x=-0.73, y=60.00, z=18.63], RemotePlayer['kutis2'/90668, l='ClientLevel', x=-17.30, y=60.00, z=25.69], RemotePlayer['motyajonsuna'/90983, l='ClientLevel', x=-4.31, y=53.00, z=34.15]]
+	Chunk stats: 361, 73
+	Level dimension: minecraft:overworld
+	Level spawn location: World: (0,61,15), Section: (at 0,13,15 in 0,3,0; chunk contains blocks 0,-64,0 to 15,319,15), Region: (0,0; contains chunks 0,0 to 31,31, blocks 0,-64,0 to 511,319,511)
+	Level time: 1759412170 game time, 49000 day time
+	Server brand: CheatBungee <- Paper
+	Server type: Non-integrated multiplayer server
+	Tracked entity count: 71
+
+-- Last reload --
+Details:
+	Reload number: 1
+	Reload reason: initial
+	Finished: Yes
+	Packs: vanilla
+
+-- System Details --
+Details:
+	Minecraft Version: 1.21.4
+	Minecraft Version ID: 1.21.4
+	Operating System: Windows 10 (amd64) version 10.0
+	Java Version: 21.0.3, Eclipse Adoptium
+	Java VM Version: OpenJDK 64-Bit Server VM (mixed mode), Eclipse Adoptium
+	Memory: 104809368 bytes (99 MiB) / 617611264 bytes (589 MiB) up to 2103443456 bytes (2006 MiB)
+	CPUs: 8
+	Processor Vendor: GenuineIntel
+	Processor Name: Intel(R) Core(TM) i3-10100 CPU @ 3.60GHz
+	Identifier: Intel64 Family 6 Model 165 Stepping 3
+	Microarchitecture: Comet Lake
+	Frequency (GHz): 3.60
+	Number of physical packages: 1
+	Number of physical CPUs: 4
+	Number of logical CPUs: 8
+	Graphics card #0 name: Intel(R) UHD Graphics 630
+	Graphics card #0 vendor: Intel Corporation
+	Graphics card #0 VRAM (MiB): 1024.00
+	Graphics card #0 deviceId: VideoController1
+	Graphics card #0 versionInfo: 30.0.101.1273
+	Memory slot #0 capacity (MiB): 8192.00
+	Memory slot #0 clockSpeed (GHz): 2.67
+	Memory slot #0 type: DDR4
+	Virtual memory max (MiB): 17993.31
+	Virtual memory used (MiB): 11665.13
+	Swap memory total (MiB): 9971.89
+	Swap memory used (MiB): 1482.90
+	Space in storage for jna.tmpdir (MiB): <path not set>
+	Space in storage for org.lwjgl.system.SharedLibraryExtractPath (MiB): <path not set>
+	Space in storage for io.netty.native.workdir (MiB): <path not set>
+	Space in storage for java.io.tmpdir (MiB): available: 6042.59, total: 121464.98
+	Space in storage for workdir (MiB): available: 576960.25, total: 953868.00
+	JVM Flags: 1 total; -XX:+ShowCodeDetailsInExceptionMessages
+	Launched Version: mcp
+	Backend library: LWJGL version 3.3.3+5
+	Backend API: Intel(R) UHD Graphics 630 GL version 3.2.0 - Build 30.0.101.1273, Intel
+	Window size: 2560x1377
+	GFLW Platform: win32
+	GL Caps: Using framebuffer using OpenGL 3.2
+	GL debug messages: 
+	Is Modded: Very likely; Client jar signature invalidated
+	Universe: 400921fb54442d18
+	Type: Client (map_client.txt)
+	Graphics mode: fast
+	Render Distance: 5/5 chunks
+	Resource Packs: vanilla
+	Current Language: en_us
+	Locale: ru_RU
+	System encoding: Cp1251
+	File encoding: UTF-8
+	CPU: 8x Intel(R) Core(TM) i3-10100 CPU @ 3.60GHz

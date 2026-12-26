@@ -1,0 +1,11 @@
+Samples: 1448
+Duration: 72.373 seconds
+Average yaw speed: 189.07834
+Average pitch speed: 43.88689
+Average acceleration: 3270.88099
+Average jerk: 59817.26809
+Maximum yaw speed: 2656.79468
+Maximum pitch speed: 480.00900
+Maximum acceleration: 100459.86719
+Maximum jerk: 3176300.50000
+Aim path samples: 18

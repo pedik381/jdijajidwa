@@ -1,0 +1,276 @@
+[19:16:55.423] === PLAYER LOGGER STARTED ===
+[19:16:55.424] Target: 2999iqNoPlay
+[19:16:55.424] File: D:\user 2\Videos\betelgeuse\.\playerlogs\2999iqNoPlay_1792329415407.txt
+[19:16:55.424] Started at: 2026-10-18T19:16:55.424245800
+[19:16:55.424] =============================
+[19:16:55.453] Target found: 2999iqNoPlay entityId=1585172
+[19:16:55.509] MovePos dx=632.0 dy=0.0 dz=31.0 onGround=true
+[19:16:55.611] MovePos dx=779.0 dy=0.0 dz=79.0 onGround=true
+[19:16:55.809] MovePos dx=-1327.0 dy=0.0 dz=-65.0 onGround=true
+[19:16:56.214] MovePos dx=-4084.0 dy=0.0 dz=-201.0 onGround=false
+[19:16:56.307] MovePos dx=-1022.0 dy=0.0 dz=-50.0 onGround=false
+[19:16:56.422] MovePos dx=-4850.0 dy=0.0 dz=-239.0 onGround=false
+[19:16:56.461] WINDOW elapsed=1000ms packets=6 | timer(packets)=0,30 | timer(delta)=5882,16 | onGroundRatio=0,50 | verdict=NO_TIMER | SPEED_BOOST(5882,16x) | FAKE_ONGROUND(50%)
+[19:16:56.608] MovePos dx=-4226.0 dy=0.0 dz=-2392.0 onGround=false
+[19:16:56.808] MovePos dx=-4798.0 dy=0.0 dz=750.0 onGround=false
+[19:16:56.920] MovePos dx=-4617.0 dy=0.0 dz=1503.0 onGround=false
+[19:16:57.112] MovePos dx=-4329.0 dy=0.0 dz=2719.0 onGround=false
+[19:16:57.314] MovePos dx=-5020.0 dy=0.0 dz=-969.0 onGround=false
+[19:16:57.424] WINDOW elapsed=1000ms packets=5 | timer(packets)=0,25 | timer(delta)=16461,70 | onGroundRatio=0,00 | verdict=NO_TIMER | SPEED_BOOST(16461,70x)
+[19:16:57.426] MovePos dx=-1254.0 dy=0.0 dz=-242.0 onGround=false
+[19:16:57.508] MovePos dx=-3765.0 dy=0.0 dz=-726.0 onGround=false
+[19:16:57.620] MovePos dx=-4844.0 dy=0.0 dz=-340.0 onGround=false
+[19:16:57.810] MovePos dx=-4856.0 dy=0.0 dz=-35.0 onGround=false
+[19:16:58.014] MovePos dx=-4856.0 dy=0.0 dz=-61.0 onGround=false
+[19:16:58.110] MovePos dx=-4089.0 dy=0.0 dz=-84.0 onGround=false
+[19:16:58.207] MovePos dx=-766.0 dy=0.0 dz=-15.0 onGround=false
+[19:16:58.314] MovePos dx=-5108.0 dy=0.0 dz=-212.0 onGround=false
+[19:16:58.451] WINDOW elapsed=1028ms packets=8 | timer(packets)=0,39 | timer(delta)=13208,81 | onGroundRatio=0,00 | verdict=NO_TIMER | SPEED_BOOST(13208,81x)
+[19:16:58.509] MovePos dx=-5107.0 dy=0.0 dz=-211.0 onGround=false
+[19:16:58.707] MovePos dx=-5109.0 dy=0.0 dz=-157.0 onGround=false
+[19:16:58.815] MovePos dx=-4854.0 dy=0.0 dz=-150.0 onGround=false
+[19:16:59.012] MovePos dx=-4855.0 dy=0.0 dz=-125.0 onGround=false
+[19:16:59.205] MovePos dx=-4856.0 dy=0.0 dz=54.0 onGround=false
+[19:16:59.312] MovePos dx=-2556.0 dy=0.0 dz=28.0 onGround=false
+[19:16:59.416] MovePos dx=-2300.0 dy=0.0 dz=25.0 onGround=false
+[19:16:59.452] WINDOW elapsed=1000ms packets=7 | timer(packets)=0,35 | timer(delta)=15123,39 | onGroundRatio=0,00 | verdict=NO_TIMER | SPEED_BOOST(15123,39x)
+[19:16:59.509] MovePos dx=-5111.0 dy=0.0 dz=57.0 onGround=false
+[19:16:59.711] MovePos dx=-5112.0 dy=0.0 dz=56.0 onGround=false
+[19:17:00.017] MovePos dx=-5111.0 dy=0.0 dz=57.0 onGround=false
+[19:17:00.020] MovePos dx=-4345.0 dy=0.0 dz=47.0 onGround=false
+[19:17:00.123] MovePos dx=-511.0 dy=0.0 dz=6.0 onGround=false
+[19:17:00.208] MovePos dx=-4856.0 dy=0.0 dz=54.0 onGround=false
+[19:17:00.557] WINDOW elapsed=1105ms packets=6 | timer(packets)=0,27 | timer(delta)=14909,25 | onGroundRatio=0,00 | verdict=NO_TIMER | SPEED_BOOST(14909,25x)
+[19:17:00.558] SUMMARY(last5s) avgTimer=0,31 avgGround=0,10 verdict=NO_TIMER | FAKE_ONGROUND(10%)
+[19:17:00.558] MovePos dx=-4856.0 dy=0.0 dz=53.0 onGround=false
+[19:17:00.624] MovePos dx=-4856.0 dy=0.0 dz=54.0 onGround=false
+[19:17:00.824] MovePos dx=-5112.0 dy=0.0 dz=56.0 onGround=false
+[19:17:00.930] MovePos dx=-5111.0 dy=0.0 dz=57.0 onGround=false
+[19:17:01.118] MovePos dx=-5112.0 dy=0.0 dz=56.0 onGround=false
+[19:17:01.219] MovePos dx=-4855.0 dy=0.0 dz=53.0 onGround=false
+[19:17:01.325] Target left view (was entityId=1585172)
+[19:17:05.211] Target found: 2999iqNoPlay entityId=1589409
+[19:17:05.212] WINDOW elapsed=4655ms packets=6 | timer(packets)=0,06 | timer(delta)=17799,89 | onGroundRatio=0,00 | verdict=NO_TIMER | SPEED_BOOST(17799,89x)
+[19:17:05.680] MovePosRot dx=-555.0 dy=0.0 dz=-686.0 yaw=137.8125 pitch=9.84375 onGround=true
+[19:17:05.772] MovePosRot dx=-811.0 dy=0.0 dz=-371.0 yaw=116.71875 pitch=15.46875 onGround=true
+[19:17:05.941] MovePos dx=-1912.0 dy=1691.0 dz=-906.0 onGround=false
+[19:17:06.022] MovePos dx=-1583.0 dy=353.0 dz=-750.0 onGround=false
+[19:17:06.128] MovePos dx=-1311.0 dy=-933.0 dz=-621.0 onGround=false
+[19:17:06.222] WINDOW elapsed=1011ms packets=5 | timer(packets)=0,25 | timer(delta)=5010,66 | onGroundRatio=0,40 | verdict=NO_TIMER | SPEED_BOOST(5010,66x) | FAKE_ONGROUND(40%)
+[19:17:06.223] SUMMARY(last5s) avgTimer=0,26 avgGround=0,08 verdict=NO_TIMER | FAKE_ONGROUND(8%)
+[19:17:06.224] MovePos dx=-1086.0 dy=-2168.0 dz=-514.0 onGround=false
+[19:17:06.429] MovePos dx=-390.0 dy=0.0 dz=-185.0 onGround=true
+[19:17:06.532] MovePos dx=-392.0 dy=0.0 dz=-186.0 onGround=true
+[19:17:06.625] MovePos dx=-54.0 dy=0.0 dz=-25.0 onGround=true
+[19:17:08.236] MovePos dx=0.0 dy=0.0 dz=0.0 onGround=true
+[19:17:08.236] WINDOW elapsed=2014ms packets=5 | timer(packets)=0,12 | timer(delta)=1518,96 | onGroundRatio=0,80 | verdict=NO_TIMER | SPEED_BOOST(1518,96x) | FAKE_ONGROUND(80%)
+[19:17:09.525] MovePos dx=-472.0 dy=0.0 dz=-224.0 onGround=true
+[19:17:09.726] MovePos dx=-1953.0 dy=2381.0 dz=-925.0 onGround=false
+[19:17:09.852] MovePos dx=-1978.0 dy=1015.0 dz=-938.0 onGround=false
+[19:17:09.941] MovePos dx=-1998.0 dy=-296.0 dz=-946.0 onGround=false
+[19:17:10.025] MovePos dx=-1006.0 dy=-624.0 dz=-477.0 onGround=false
+[19:17:10.025] WINDOW elapsed=1789ms packets=5 | timer(packets)=0,14 | timer(delta)=5854,69 | onGroundRatio=0,20 | verdict=NO_TIMER | SPEED_BOOST(5854,69x) | FAKE_ONGROUND(20%)
+[19:17:10.126] MovePosRot dx=-3039.0 dy=-3700.0 dz=-1437.0 yaw=112.5 pitch=14.0625 onGround=false
+[19:17:10.229] MovePosRot dx=-3395.0 dy=1552.0 dz=-814.0 yaw=102.65625 pitch=5.625 onGround=false
+[19:17:10.325] MovePosRot dx=-3875.0 dy=2048.0 dz=-1020.0 yaw=104.0625 pitch=5.625 onGround=false
+[19:17:10.437] MovePosRot dx=-3977.0 dy=1720.0 dz=-1481.0 yaw=112.5 pitch=5.625 onGround=false
+[19:17:10.524] MovePosRot dx=-2531.0 dy=2381.0 dz=-1856.0 yaw=129.375 pitch=2.8125 onGround=false
+[19:17:10.623] MovePosRot dx=-2187.0 dy=1015.0 dz=-2054.0 yaw=132.1875 pitch=4.21875 onGround=false
+[19:17:10.731] MovePos dx=-2102.0 dy=-296.0 dz=-1974.0 onGround=false
+[19:17:10.838] MovePosRot dx=-2025.0 dy=-1557.0 dz=-1913.0 yaw=136.40625 pitch=5.625 onGround=false
+[19:17:10.932] MovePosRot dx=-1943.0 dy=-2767.0 dz=-1881.0 yaw=137.8125 pitch=5.625 onGround=false
+[19:17:11.023] MovePos dx=-1143.0 dy=1224.0 dz=-2906.0 onGround=false
+[19:17:11.033] WINDOW elapsed=1008ms packets=10 | timer(packets)=0,50 | timer(delta)=11225,13 | onGroundRatio=0,00 | verdict=NO_TIMER | SPEED_BOOST(11225,13x)
+[19:17:11.135] MovePos dx=-561.0 dy=2381.0 dz=-1480.0 onGround=false
+[19:17:11.220] MovePos dx=-1176.0 dy=1015.0 dz=-1334.0 onGround=false
+[19:17:11.323] MovePos dx=-1237.0 dy=-296.0 dz=-1403.0 onGround=false
+[19:17:11.536] MovePos dx=-876.0 dy=1365.0 dz=-993.0 onGround=false
+[19:17:11.626] MovePos dx=-1724.0 dy=1691.0 dz=-1956.0 onGround=false
+[19:17:11.723] MovePos dx=-1691.0 dy=353.0 dz=-1918.0 onGround=false
+[19:17:11.827] MovePos dx=-835.0 dy=-309.0 dz=-947.0 onGround=false
+[19:17:11.936] MovePos dx=-2470.0 dy=-2792.0 dz=-2802.0 onGround=false
+[19:17:12.035] WINDOW elapsed=1000ms packets=8 | timer(packets)=0,40 | timer(delta)=7422,15 | onGroundRatio=0,00 | verdict=NO_TIMER | SPEED_BOOST(7422,15x)
+[19:17:12.035] SUMMARY(last5s) avgTimer=0,28 avgGround=0,28 verdict=NO_TIMER | FAKE_ONGROUND(28%)
+[19:17:12.132] MovePos dx=-955.0 dy=1365.0 dz=-1083.0 onGround=false
+[19:17:12.190] MovePos dx=-938.0 dy=1016.0 dz=-1065.0 onGround=false
+[19:17:12.233] MovePos dx=-923.0 dy=675.0 dz=-1047.0 onGround=false
+[19:17:12.333] MovePos dx=-1605.0 dy=353.0 dz=-1820.0 onGround=false
+[19:17:12.439] MovePos dx=-1328.0 dy=-933.0 dz=-1506.0 onGround=false
+[19:17:12.540] MovePos dx=-1100.0 dy=-2168.0 dz=-1248.0 onGround=false
+[19:17:12.721] MovePos dx=-611.0 dy=0.0 dz=-692.0 onGround=true
+[19:17:12.827] MovePos dx=-118.0 dy=0.0 dz=-134.0 onGround=true
+[19:17:12.940] MovePos dx=-118.0 dy=0.0 dz=-134.0 onGround=true
+[19:17:13.043] WINDOW elapsed=1010ms packets=9 | timer(packets)=0,45 | timer(delta)=4617,93 | onGroundRatio=0,33 | verdict=NO_TIMER | SPEED_BOOST(4617,93x) | FAKE_ONGROUND(33%)
+[19:17:13.046] MovePos dx=-11.0 dy=0.0 dz=-12.0 onGround=true
+[19:17:14.528] MovePos dx=-345.0 dy=0.0 dz=-392.0 onGround=true
+[19:17:14.629] MovePos dx=-1170.0 dy=0.0 dz=-1327.0 onGround=true
+[19:17:14.828] MovePos dx=-2281.0 dy=3056.0 dz=-2587.0 onGround=false
+[19:17:14.936] MovePos dx=-762.0 dy=340.0 dz=-864.0 onGround=false
+[19:17:14.936] WINDOW elapsed=1893ms packets=5 | timer(packets)=0,13 | timer(delta)=4934,72 | onGroundRatio=0,60 | verdict=NO_TIMER | SPEED_BOOST(4934,72x) | FAKE_ONGROUND(60%)
+[19:17:15.028] MovePos dx=-1524.0 dy=-296.0 dz=-1729.0 onGround=false
+[19:17:15.123] MovePos dx=-1526.0 dy=-1557.0 dz=-1731.0 onGround=false
+[19:17:15.443] MovePos dx=-918.0 dy=1016.0 dz=-1041.0 onGround=false
+[19:17:15.532] MovePos dx=-2677.0 dy=1028.0 dz=-3036.0 onGround=false
+[19:17:15.625] MovePos dx=-1732.0 dy=-933.0 dz=-1965.0 onGround=false
+[19:17:15.748] MovePos dx=-852.0 dy=-933.0 dz=-967.0 onGround=false
+[19:17:15.966] WINDOW elapsed=1030ms packets=6 | timer(packets)=0,29 | timer(delta)=8307,24 | onGroundRatio=0,00 | verdict=NO_TIMER | SPEED_BOOST(8307,24x)
+[19:17:16.038] MovePos dx=-1952.0 dy=2381.0 dz=-2100.0 onGround=false
+[19:17:16.142] MovePos dx=-3057.0 dy=1028.0 dz=-2540.0 onGround=false
+[19:17:16.227] MovePos dx=-1047.0 dy=-309.0 dz=-712.0 onGround=false
+[19:17:16.325] MovePos dx=-3209.0 dy=-2792.0 dz=-1812.0 onGround=false
+[19:17:16.442] MovePos dx=-2186.0 dy=-3354.0 dz=-984.0 onGround=false
+[19:17:16.537] MovePos dx=-1105.0 dy=-2106.0 dz=-436.0 onGround=false
+[19:17:16.637] MovePos dx=-2230.0 dy=-5045.0 dz=-778.0 onGround=false
+[19:17:16.745] MovePos dx=-3386.0 dy=-9564.0 dz=-971.0 onGround=false
+[19:17:16.986] WINDOW elapsed=1020ms packets=8 | timer(packets)=0,39 | timer(delta)=9332,31 | onGroundRatio=0,00 | verdict=NO_TIMER | SPEED_BOOST(9332,31x)
+[19:17:17.029] MovePos dx=-2846.0 dy=3056.0 dz=2508.0 onGround=false
+[19:17:17.121] MovePos dx=-934.0 dy=340.0 dz=825.0 onGround=false
+[19:17:17.229] MovePos dx=-1853.0 dy=-296.0 dz=1633.0 onGround=false
+[19:17:17.325] MovePos dx=-1833.0 dy=-1557.0 dz=1616.0 onGround=false
+[19:17:17.442] MovePos dx=-1817.0 dy=-2767.0 dz=1602.0 onGround=false
+[19:17:17.724] MovePos dx=-2157.0 dy=2381.0 dz=1801.0 onGround=false
+[19:17:17.858] MovePos dx=-3299.0 dy=1028.0 dz=2092.0 onGround=false
+[19:17:17.962] MovePos dx=-1114.0 dy=-309.0 dz=563.0 onGround=false
+[19:17:18.016] WINDOW elapsed=1030ms packets=8 | timer(packets)=0,39 | timer(delta)=9051,47 | onGroundRatio=0,00 | verdict=NO_TIMER | SPEED_BOOST(9051,47x)
+[19:17:18.016] SUMMARY(last5s) avgTimer=0,33 avgGround=0,19 verdict=NO_TIMER | FAKE_ONGROUND(19%)
+[19:17:18.027] MovePos dx=-2139.0 dy=-1557.0 dz=965.0 onGround=false
+[19:17:18.136] MovePos dx=-1771.0 dy=-2767.0 dz=799.0 onGround=false
+[19:17:18.231] MovePos dx=-1467.0 dy=-3928.0 dz=662.0 onGround=false
+[19:17:18.428] MovePos dx=-1384.0 dy=0.0 dz=-1569.0 onGround=true
+[19:17:18.531] MovePos dx=-122.0 dy=0.0 dz=-139.0 onGround=true
+[19:17:18.629] MovePos dx=-103.0 dy=0.0 dz=-117.0 onGround=true
+[19:17:18.733] MovePos dx=-30.0 dy=0.0 dz=-35.0 onGround=true
+[19:17:19.017] WINDOW elapsed=1001ms packets=7 | timer(packets)=0,35 | timer(delta)=3591,22 | onGroundRatio=0,57 | verdict=NO_TIMER | SPEED_BOOST(3591,22x) | FAKE_ONGROUND(57%)
+[19:17:20.287] MovePos dx=0.0 dy=0.0 dz=0.0 onGround=true
+[19:17:21.059] MoveRot yaw=135.0 pitch=7.03125 onGround=true
+[19:17:21.159] MoveRot yaw=92.8125 pitch=25.3125 onGround=true
+[19:17:21.260] MovePosRot dx=-452.0 dy=0.0 dz=263.0 yaw=59.0625 pitch=33.75 onGround=true
+[19:17:21.463] MovePos dx=-1057.0 dy=-2191.0 dz=667.0 onGround=false
+[19:17:21.463] WINDOW elapsed=2446ms packets=5 | timer(packets)=0,10 | timer(delta)=1266,12 | onGroundRatio=0,80 | verdict=NO_TIMER | SPEED_BOOST(1266,12x) | FAKE_ONGROUND(80%)
+[19:17:21.754] MovePosRot dx=-539.0 dy=-1580.0 dz=374.0 yaw=1.40625 pitch=25.3125 onGround=false
+[19:17:21.963] MovePosRot dx=-299.0 dy=0.0 dz=207.0 yaw=-73.125 pitch=25.3125 onGround=true
+[19:17:22.049] MovePos dx=-90.0 dy=0.0 dz=61.0 onGround=true
+[19:17:22.153] MovePosRot dx=1246.0 dy=0.0 dz=405.0 yaw=-73.125 pitch=11.25 onGround=true
+[19:17:22.250] MovePosRot dx=644.0 dy=0.0 dz=202.0 yaw=-88.59375 pitch=-1.40625 onGround=true
+[19:17:22.349] MovePosRot dx=193.0 dy=0.0 dz=60.0 yaw=-90.0 pitch=-1.40625 onGround=true
+[19:17:22.463] WINDOW elapsed=1000ms packets=6 | timer(packets)=0,30 | timer(delta)=1039,11 | onGroundRatio=0,83 | verdict=NO_TIMER | SPEED_BOOST(1039,11x) | FAKE_ONGROUND(83%)
+[19:17:22.475] MovePos dx=57.0 dy=0.0 dz=18.0 onGround=true
+[19:17:22.752] MoveRot yaw=-43.59375 pitch=-12.65625 onGround=true
+[19:17:22.850] MovePosRot dx=473.0 dy=0.0 dz=1065.0 yaw=-37.96875 pitch=-15.46875 onGround=true
+[19:17:22.956] MovePos dx=0.0 dy=0.0 dz=547.0 onGround=true
+[19:17:23.057] MovePos dx=0.0 dy=0.0 dz=163.0 onGround=true
+[19:17:23.153] MovePos dx=0.0 dy=0.0 dz=48.0 onGround=true
+[19:17:23.464] WINDOW elapsed=1001ms packets=6 | timer(packets)=0,30 | timer(delta)=1140,34 | onGroundRatio=1,00 | verdict=NO_TIMER | SPEED_BOOST(1140,34x) | GROUNDED
+[19:17:23.464] SUMMARY(last5s) avgTimer=0,29 avgGround=0,64 verdict=NO_TIMER | FAKE_ONGROUND(64%)
+[19:17:26.287] MovePos dx=0.0 dy=0.0 dz=0.0 onGround=true
+[19:17:31.857] MoveRot yaw=61.875 pitch=7.03125 onGround=true
+[19:17:31.976] MoveRot yaw=84.375 pitch=25.3125 onGround=true
+[19:17:32.060] MoveRot yaw=85.78125 pitch=25.3125 onGround=true
+[19:17:32.389] MoveRot yaw=82.96875 pitch=22.5 onGround=true
+[19:17:32.389] WINDOW elapsed=8925ms packets=5 | timer(packets)=0,03 | timer(delta)=0,00 | onGroundRatio=1,00 | verdict=NO_TIMER | GROUNDED
+[19:17:32.389] SUMMARY(last5s) avgTimer=0,22 avgGround=0,84 verdict=NO_TIMER | FAKE_ONGROUND(84%)
+[19:17:32.566] MoveRot yaw=85.78125 pitch=19.6875 onGround=true
+[19:17:32.704] MoveRot yaw=85.78125 pitch=9.84375 onGround=true
+[19:17:32.759] MoveRot yaw=87.1875 pitch=7.03125 onGround=true
+[19:17:32.862] MoveRot yaw=88.59375 pitch=7.03125 onGround=true
+[19:17:32.963] MoveRot yaw=91.40625 pitch=7.03125 onGround=true
+[19:17:33.411] WINDOW elapsed=1022ms packets=5 | timer(packets)=0,24 | timer(delta)=0,00 | onGroundRatio=1,00 | verdict=NO_TIMER | GROUNDED
+[19:17:35.262] MovePos dx=0.0 dy=0.0 dz=0.0 onGround=true
+[19:17:38.264] MovePos dx=0.0 dy=0.0 dz=0.0 onGround=true
+[19:17:41.258] MovePos dx=0.0 dy=0.0 dz=0.0 onGround=true
+[19:17:42.362] MovePos dx=0.0 dy=0.0 dz=29.0 onGround=true
+[19:17:42.971] MoveRot yaw=-12.65625 pitch=18.28125 onGround=true
+[19:17:42.972] WINDOW elapsed=9560ms packets=5 | timer(packets)=0,03 | timer(delta)=20,71 | onGroundRatio=1,00 | verdict=NO_TIMER | SPEED_BOOST(20,71x) | GROUNDED
+[19:17:42.972] SUMMARY(last5s) avgTimer=0,18 avgGround=0,97 verdict=NO_TIMER | GROUNDED
+[19:17:43.159] MoveRot yaw=-66.09375 pitch=15.46875 onGround=true
+[19:17:43.359] MoveRot yaw=-64.6875 pitch=15.46875 onGround=true
+[19:17:43.465] MoveRot yaw=-91.40625 pitch=0.0 onGround=true
+[19:17:43.664] MovePos dx=-2069.0 dy=0.0 dz=6.0 onGround=true
+[19:17:43.777] MovePosRot dx=-1589.0 dy=0.0 dz=-25.0 yaw=-88.59375 pitch=1.40625 onGround=true
+[19:17:43.867] MovePosRot dx=48.0 dy=0.0 dz=12.0 yaw=-87.1875 pitch=1.40625 onGround=true
+[19:17:43.971] WINDOW elapsed=1000ms packets=6 | timer(packets)=0,30 | timer(delta)=2148,81 | onGroundRatio=1,00 | verdict=NO_TIMER | SPEED_BOOST(2148,81x) | GROUNDED
+[19:17:43.982] MovePos dx=1626.0 dy=0.0 dz=81.0 onGround=true
+[19:17:44.074] MovePos dx=147.0 dy=1365.0 dz=55.0 onGround=false
+[19:17:44.172] MovePos dx=329.0 dy=1691.0 dz=16.0 onGround=false
+[19:17:44.277] MovePos dx=368.0 dy=353.0 dz=19.0 onGround=false
+[19:17:44.373] MovePos dx=304.0 dy=-933.0 dz=15.0 onGround=false
+[19:17:44.572] MovePosRot dx=102.0 dy=0.0 dz=5.0 yaw=-82.96875 pitch=-15.46875 onGround=true
+[19:17:44.682] MovePos dx=19.0 dy=0.0 dz=1.0 onGround=true
+[19:17:44.971] WINDOW elapsed=1000ms packets=7 | timer(packets)=0,35 | timer(delta)=1480,29 | onGroundRatio=0,43 | verdict=NO_TIMER | SPEED_BOOST(1480,29x) | FAKE_ONGROUND(43%)
+[19:17:45.774] MoveRot yaw=40.78125 pitch=-1.40625 onGround=true
+[19:17:45.876] MoveRot yaw=74.53125 pitch=0.0 onGround=true
+[19:17:46.067] MoveRot yaw=80.15625 pitch=19.6875 onGround=true
+[19:17:46.282] MovePosRot dx=2569.0 dy=0.0 dz=-43.0 yaw=94.21875 pitch=36.5625 onGround=true
+[19:17:46.377] MovePosRot dx=153.0 dy=0.0 dz=7.0 yaw=94.21875 pitch=33.75 onGround=true
+[19:17:46.377] WINDOW elapsed=1406ms packets=5 | timer(packets)=0,18 | timer(delta)=1944,46 | onGroundRatio=1,00 | verdict=NO_TIMER | SPEED_BOOST(1944,46x) | GROUNDED
+[19:17:46.577] MovePos dx=-1324.0 dy=0.0 dz=-110.0 onGround=true
+[19:17:47.001] MovePos dx=-2292.0 dy=0.0 dz=-191.0 onGround=false
+[19:17:47.076] MovePos dx=-2547.0 dy=0.0 dz=-211.0 onGround=false
+[19:17:47.181] MovePos dx=-4585.0 dy=0.0 dz=-381.0 onGround=false
+[19:17:47.279] MovePos dx=0.0 dy=0.0 dz=0.0 onGround=false
+[19:17:47.381] WINDOW elapsed=1004ms packets=5 | timer(packets)=0,25 | timer(delta)=7703,60 | onGroundRatio=0,20 | verdict=NO_TIMER | SPEED_BOOST(7703,60x) | FAKE_ONGROUND(20%)
+[19:17:47.396] MovePos dx=-4585.0 dy=0.0 dz=-381.0 onGround=false
+[19:17:47.505] MovePos dx=-2554.0 dy=0.0 dz=-104.0 onGround=false
+[19:17:47.573] MovePos dx=-2043.0 dy=0.0 dz=-84.0 onGround=false
+[19:17:47.757] MovePos dx=-4598.0 dy=0.0 dz=-164.0 onGround=false
+[19:17:47.877] MovePos dx=-4853.0 dy=0.0 dz=-174.0 onGround=false
+[19:17:47.985] MovePos dx=-4853.0 dy=0.0 dz=-173.0 onGround=false
+[19:17:48.179] MovePos dx=-4820.0 dy=0.0 dz=-592.0 onGround=false
+[19:17:48.380] MovePos dx=-4464.0 dy=0.0 dz=1113.0 onGround=false
+[19:17:48.400] WINDOW elapsed=1019ms packets=8 | timer(packets)=0,39 | timer(delta)=14631,59 | onGroundRatio=0,00 | verdict=NO_TIMER | SPEED_BOOST(14631,59x)
+[19:17:48.400] SUMMARY(last5s) avgTimer=0,29 avgGround=0,53 verdict=NO_TIMER | FAKE_ONGROUND(53%)
+[19:17:48.492] MovePos dx=-4449.0 dy=0.0 dz=1172.0 onGround=false
+[19:17:48.676] MovePos dx=-4488.0 dy=0.0 dz=-1011.0 onGround=false
+[19:17:48.885] MovePos dx=-4488.0 dy=0.0 dz=-1011.0 onGround=false
+[19:17:49.044] MovePos dx=-4737.0 dy=0.0 dz=-1068.0 onGround=false
+[19:17:49.179] MovePos dx=-4738.0 dy=0.0 dz=-1067.0 onGround=false
+[19:17:49.381] MovePos dx=-4737.0 dy=0.0 dz=-1068.0 onGround=false
+[19:17:49.416] WINDOW elapsed=1016ms packets=6 | timer(packets)=0,30 | timer(delta)=16626,55 | onGroundRatio=0,00 | verdict=NO_TIMER | SPEED_BOOST(16626,55x)
+[19:17:49.480] MovePos dx=-4489.0 dy=0.0 dz=-1011.0 onGround=false
+[19:17:49.680] MovePos dx=-4488.0 dy=0.0 dz=-1011.0 onGround=false
+[19:17:49.871] MovePos dx=-4488.0 dy=0.0 dz=-1011.0 onGround=false
+[19:17:49.984] MovePos dx=-4488.0 dy=0.0 dz=-1011.0 onGround=false
+[19:17:50.172] MovePos dx=-4737.0 dy=0.0 dz=-1068.0 onGround=false
+[19:17:50.274] MovePos dx=0.0 dy=0.0 dz=0.0 onGround=false
+[19:17:50.378] MovePos dx=-4738.0 dy=0.0 dz=-1067.0 onGround=false
+[19:17:50.417] WINDOW elapsed=1001ms packets=7 | timer(packets)=0,35 | timer(delta)=14344,59 | onGroundRatio=0,00 | verdict=NO_TIMER | SPEED_BOOST(14344,59x)
+[19:17:50.485] MovePos dx=-4737.0 dy=0.0 dz=-1067.0 onGround=false
+[19:17:50.677] MovePos dx=-3889.0 dy=0.0 dz=2458.0 onGround=false
+[19:17:50.891] MovePos dx=-3889.0 dy=0.0 dz=2459.0 onGround=false
+[19:17:50.980] MovePos dx=-3888.0 dy=0.0 dz=2458.0 onGround=false
+[19:17:51.187] MovePos dx=-4488.0 dy=0.0 dz=-1011.0 onGround=false
+[19:17:51.383] MovePos dx=-4738.0 dy=0.0 dz=-1067.0 onGround=false
+[19:17:51.418] WINDOW elapsed=1001ms packets=6 | timer(packets)=0,30 | timer(delta)=15461,74 | onGroundRatio=0,00 | verdict=NO_TIMER | SPEED_BOOST(15461,74x)
+[19:17:51.485] MovePos dx=-4737.0 dy=0.0 dz=-1068.0 onGround=false
+[19:17:51.673] MovePos dx=-4738.0 dy=0.0 dz=-1067.0 onGround=false
+[19:17:51.879] MovePos dx=-3862.0 dy=0.0 dz=2499.0 onGround=false
+[19:17:51.983] MovePos dx=-4511.0 dy=0.0 dz=-905.0 onGround=false
+[19:17:52.174] MovePos dx=-4511.0 dy=0.0 dz=-905.0 onGround=false
+[19:17:52.373] MovePos dx=-4510.0 dy=0.0 dz=-905.0 onGround=false
+[19:17:52.428] WINDOW elapsed=1010ms packets=6 | timer(packets)=0,30 | timer(delta)=16054,56 | onGroundRatio=0,00 | verdict=NO_TIMER | SPEED_BOOST(16054,56x)
+[19:17:52.489] MovePos dx=-4762.0 dy=0.0 dz=-956.0 onGround=false
+[19:17:52.676] MovePos dx=-4761.0 dy=0.0 dz=-955.0 onGround=false
+[19:17:52.884] MovePos dx=-4766.0 dy=0.0 dz=-931.0 onGround=false
+[19:17:52.983] MovePos dx=529.0 dy=0.0 dz=-4313.0 onGround=false
+[19:17:53.077] MovePos dx=31.0 dy=0.0 dz=-253.0 onGround=false
+[19:17:53.172] MovePos dx=-1276.0 dy=0.0 dz=-4420.0 onGround=false
+[19:17:53.295] MovePos dx=0.0 dy=0.0 dz=0.0 onGround=false
+[19:17:53.380] MovePos dx=-4028.0 dy=0.0 dz=-2224.0 onGround=false
+[19:17:53.429] WINDOW elapsed=1000ms packets=8 | timer(packets)=0,40 | timer(delta)=10561,73 | onGroundRatio=0,00 | verdict=NO_TIMER | SPEED_BOOST(10561,73x)
+[19:17:53.429] SUMMARY(last5s) avgTimer=0,33 avgGround=0,00 verdict=NO_TIMER
+[19:17:53.543] MovePos dx=-4328.0 dy=0.0 dz=379.0 onGround=false
+[19:17:53.641] MovePos dx=-255.0 dy=0.0 dz=23.0 onGround=false
+[19:17:53.707] MovePos dx=-4837.0 dy=0.0 dz=423.0 onGround=false
+[19:17:53.891] MovePos dx=-4838.0 dy=0.0 dz=424.0 onGround=false
+[19:17:53.993] MovePos dx=-4838.0 dy=0.0 dz=423.0 onGround=false
+[19:17:54.172] Target left view (was entityId=1589409)
+[19:18:06.589] 
+[19:18:06.589] === SESSION ENDED ===
+[19:18:06.589] Duration: 71166 ms
+[19:18:06.589] Total packets: 215
+[19:18:06.589] Total windows: 33
+[19:18:06.589] Average timer(packets)=0,277
+[19:18:06.589] Average timer(delta)=7838,662
+[19:18:06.589] Average onGroundRatio=0,302
+[19:18:06.589] Verdict: NO_TIMER | SPEED_BOOST(7838,66x) | FAKE_ONGROUND(30%)
+[19:18:06.589] =====================

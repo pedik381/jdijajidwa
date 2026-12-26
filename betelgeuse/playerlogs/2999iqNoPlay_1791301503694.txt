@@ -1,0 +1,15 @@
+[21:45:03.694] === PLAYER LOGGER STARTED ===
+[21:45:03.694] Target: 2999iqNoPlay
+[21:45:03.694] File: D:\user 2\Videos\betelgeuse\.\playerlogs\2999iqNoPlay_1791301503694.txt
+[21:45:03.694] Started at: 2026-10-06T21:45:03.694962800
+[21:45:03.694] =============================
+[21:48:21.518] 
+[21:48:21.518] === SESSION ENDED ===
+[21:48:21.518] Duration: 197824 ms
+[21:48:21.518] Total packets: 237
+[21:48:21.518] Total windows: 30
+[21:48:21.518] Average timer(packets)=0,318
+[21:48:21.518] Average timer(delta)=2583,756
+[21:48:21.518] Average onGroundRatio=0,422
+[21:48:21.518] Verdict: NO_TIMER | SPEED_BOOST(2583,76x) | FAKE_ONGROUND(42%)
+[21:48:21.518] =====================

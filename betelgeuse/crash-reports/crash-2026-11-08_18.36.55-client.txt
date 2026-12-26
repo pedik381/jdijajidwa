@@ -1,0 +1,127 @@
+---- Minecraft Crash Report ----
+// Shall we play a game?
+
+Time: 2026-11-08 18:36:55
+Description: Rendering screen
+
+java.lang.IllegalStateException: BufferBuilder was empty
+	at com.mojang.blaze3d.vertex.BufferBuilder.buildOrThrow(BufferBuilder.java:60)
+	at betelgeise.hack.utils.RenderUtil$Font.drawString(RenderUtil.java:343)
+	at betelgeise.hack.utils.font.api.Font.drawString(Font.java:41)
+	at betelgeise.hack.clickGui.ClickGui.render(Unknown Source)
+	at net.minecraft.client.gui.screens.Screen.renderWithTooltip(Screen.java:111)
+	at net.minecraft.client.renderer.GameRenderer.render(GameRenderer.java:504)
+	at net.minecraft.client.Minecraft.runTick(Minecraft.java:1247)
+	at net.minecraft.client.Minecraft.run(Minecraft.java:850)
+	at net.minecraft.client.main.Main.main(Main.java:240)
+	at mcp.client.Start.main(Start.java:17)
+
+
+A detailed walkthrough of the error, its code path and all known details is as follows:
+---------------------------------------------------------------------------------------
+
+-- Head --
+Thread: Render thread
+Stacktrace:
+	at com.mojang.blaze3d.vertex.BufferBuilder.buildOrThrow(BufferBuilder.java:60)
+	at betelgeise.hack.utils.RenderUtil$Font.drawString(RenderUtil.java:343)
+	at betelgeise.hack.utils.font.api.Font.drawString(Font.java:41)
+	at betelgeise.hack.clickGui.ClickGui.render(Unknown Source)
+	at net.minecraft.client.gui.screens.Screen.renderWithTooltip(Screen.java:111)
+
+-- Screen render details --
+Details:
+	Screen name: betelgeise.hack.clickGui.ClickGui
+	Mouse location: Scaled: (268, 687). Absolute: (537.000000, 1374.000000)
+	Screen size: Scaled: (1280, 689). Absolute: (2560, 1377). Scale factor of 2.000000
+Stacktrace:
+	at net.minecraft.client.renderer.GameRenderer.render(GameRenderer.java:504)
+	at net.minecraft.client.Minecraft.runTick(Minecraft.java:1247)
+	at net.minecraft.client.Minecraft.run(Minecraft.java:850)
+	at net.minecraft.client.main.Main.main(Main.java:240)
+	at mcp.client.Start.main(Start.java:17)
+
+-- Uptime --
+Details:
+	JVM uptime: 1003.558s
+	Wall uptime: 973.235s
+	High-res time: 971.552s
+	Client ticks: 18646 ticks / 932.300s
+Stacktrace:
+	at net.minecraft.client.Minecraft.fillReport(Minecraft.java:2266)
+	at net.minecraft.client.Minecraft.emergencySaveAndCrash(Minecraft.java:914)
+	at net.minecraft.client.Minecraft.run(Minecraft.java:870)
+	at net.minecraft.client.main.Main.main(Main.java:240)
+	at mcp.client.Start.main(Start.java:17)
+
+-- Affected level --
+Details:
+	All players: 13 total; [LocalPlayer['3hadrot'/12022, l='ClientLevel', x=18.27, y=74.00, z=-2.70], RemotePlayer['#87937cc4aa8d6b1'/200563583, l='ClientLevel', x=-11.50, y=74.00, z=13.50], RemotePlayer['#daeeab466df8689'/2039567875, l='ClientLevel', x=17.50, y=74.00, z=11.50], RemotePlayer['#996549c50ef1779'/996787473, l='ClientLevel', x=12.50, y=74.00, z=13.50], RemotePlayer['#82c51f1319241cb'/2016686238, l='ClientLevel', x=-16.50, y=74.00, z=11.50], RemotePlayer['#3318dec17472679'/807902521, l='ClientLevel', x=-18.50, y=74.00, z=7.50], RemotePlayer['#33a64bf535a5a05'/2112552320, l='ClientLevel', x=19.50, y=74.00, z=7.50], RemotePlayer['Evwver'/10340, l='ClientLevel', x=0.38, y=72.00, z=9.03], RemotePlayer['dashaxddd'/12326, l='ClientLevel', x=5.01, y=74.00, z=-0.73], RemotePlayer['litk3d'/12376, l='ClientLevel', x=8.37, y=72.50, z=17.89], RemotePlayer['Igor202022'/12462, l='ClientLevel', x=19.33, y=74.00, z=-2.63], RemotePlayer['Chessy_UwU'/12466, l='ClientLevel', x=28.63, y=74.50, z=-10.45], RemotePlayer['lithum'/12483, l='ClientLevel', x=-1.39, y=74.22, z=-0.63]]
+	Chunk stats: 441, 265
+	Level dimension: minecraft:overworld
+	Level spawn location: World: (0,-60,0), Section: (at 0,4,0 in 0,-4,0; chunk contains blocks 0,-64,0 to 15,319,15), Region: (0,0; contains chunks 0,0 to 31,31, blocks 0,-64,0 to 511,319,511)
+	Level time: 434896955 game time, 45942000 day time
+	Server brand: CheatBungee <- Paper
+	Server type: Non-integrated multiplayer server
+	Tracked entity count: 41
+
+-- Last reload --
+Details:
+	Reload number: 1
+	Reload reason: initial
+	Finished: Yes
+	Packs: vanilla
+
+-- System Details --
+Details:
+	Minecraft Version: 1.21.4
+	Minecraft Version ID: 1.21.4
+	Operating System: Windows 10 (amd64) version 10.0
+	Java Version: 21.0.3, Eclipse Adoptium
+	Java VM Version: OpenJDK 64-Bit Server VM (mixed mode), Eclipse Adoptium
+	Memory: 319406440 bytes (304 MiB) / 597688320 bytes (570 MiB) up to 2103443456 bytes (2006 MiB)
+	CPUs: 8
+	Processor Vendor: GenuineIntel
+	Processor Name: Intel(R) Core(TM) i3-10100 CPU @ 3.60GHz
+	Identifier: Intel64 Family 6 Model 165 Stepping 3
+	Microarchitecture: Comet Lake
+	Frequency (GHz): 3.60
+	Number of physical packages: 1
+	Number of physical CPUs: 4
+	Number of logical CPUs: 8
+	Graphics card #0 name: Intel(R) UHD Graphics 630
+	Graphics card #0 vendor: Intel Corporation
+	Graphics card #0 VRAM (MiB): 1024.00
+	Graphics card #0 deviceId: VideoController1
+	Graphics card #0 versionInfo: 30.0.101.1273
+	Memory slot #0 capacity (MiB): 8192.00
+	Memory slot #0 clockSpeed (GHz): 2.67
+	Memory slot #0 type: DDR4
+	Virtual memory max (MiB): 14421.41
+	Virtual memory used (MiB): 11486.48
+	Swap memory total (MiB): 6400.00
+	Swap memory used (MiB): 0.00
+	Space in storage for jna.tmpdir (MiB): <path not set>
+	Space in storage for org.lwjgl.system.SharedLibraryExtractPath (MiB): <path not set>
+	Space in storage for io.netty.native.workdir (MiB): <path not set>
+	Space in storage for java.io.tmpdir (MiB): available: 9848.23, total: 121464.98
+	Space in storage for workdir (MiB): available: 574208.13, total: 953868.00
+	JVM Flags: 1 total; -XX:+ShowCodeDetailsInExceptionMessages
+	Launched Version: mcp
+	Backend library: LWJGL version 3.3.3+5
+	Backend API: Intel(R) UHD Graphics 630 GL version 3.2.0 - Build 30.0.101.1273, Intel
+	Window size: 2560x1377
+	GFLW Platform: win32
+	GL Caps: Using framebuffer using OpenGL 3.2
+	GL debug messages: 
+	Is Modded: Very likely; Client jar signature invalidated
+	Universe: 400921fb54442d18
+	Type: Client (map_client.txt)
+	Graphics mode: fast
+	Render Distance: 7/8 chunks
+	Resource Packs: vanilla
+	Current Language: en_us
+	Locale: ru_RU
+	System encoding: Cp1251
+	File encoding: UTF-8
+	CPU: 8x Intel(R) Core(TM) i3-10100 CPU @ 3.60GHz

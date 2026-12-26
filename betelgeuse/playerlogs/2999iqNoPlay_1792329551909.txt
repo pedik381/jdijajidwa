@@ -1,0 +1,52 @@
+[19:19:11.910] === PLAYER LOGGER STARTED ===
+[19:19:11.910] Target: 2999iqNoPlay
+[19:19:11.910] File: D:\user 2\Videos\betelgeuse\.\playerlogs\2999iqNoPlay_1792329551909.txt
+[19:19:11.910] Started at: 2026-10-18T19:19:11.910977500
+[19:19:11.910] =============================
+[19:19:11.932] Target found: 2999iqNoPlay entityId=1594264
+[19:19:12.101] MovePos dx=-4551.0 dy=0.0 dz=669.0 onGround=false
+[19:19:12.216] MovePos dx=-4552.0 dy=0.0 dz=670.0 onGround=false
+[19:19:12.389] MovePos dx=-4552.0 dy=0.0 dz=669.0 onGround=false
+[19:19:12.598] MovePos dx=-4551.0 dy=0.0 dz=670.0 onGround=false
+[19:19:12.716] MovePos dx=-3897.0 dy=0.0 dz=-2898.0 onGround=false
+[19:19:12.892] MovePos dx=-3820.0 dy=0.0 dz=-2998.0 onGround=false
+[19:19:12.941] WINDOW elapsed=1030ms packets=11 | timer(packets)=0,53 | timer(delta)=14625,17 | onGroundRatio=0,00 | verdict=NO_TIMER | SPEED_BOOST(14625,17x)
+[19:19:12.990] MovePos dx=-1533.0 dy=0.0 dz=23.0 onGround=false
+[19:19:13.107] MovePos dx=-3323.0 dy=0.0 dz=50.0 onGround=false
+[19:19:13.222] MovePos dx=-4544.0 dy=0.0 dz=717.0 onGround=false
+[19:19:13.383] MovePos dx=-4576.0 dy=0.0 dz=479.0 onGround=false
+[19:19:13.506] MovePos dx=-4187.0 dy=0.0 dz=-1907.0 onGround=false
+[19:19:13.618] MovePos dx=0.0 dy=0.0 dz=0.0 onGround=false
+[19:19:13.728] MovePos dx=-4529.0 dy=0.0 dz=-805.0 onGround=false
+[19:19:13.909] MovePos dx=-4800.0 dy=0.0 dz=-738.0 onGround=false
+[19:19:13.956] WINDOW elapsed=1016ms packets=8 | timer(packets)=0,39 | timer(delta)=12311,78 | onGroundRatio=0,00 | verdict=NO_TIMER | SPEED_BOOST(12311,78x)
+[19:19:14.008] MovePos dx=-4852.0 dy=0.0 dz=-206.0 onGround=false
+[19:19:14.256] MovePos dx=-4854.0 dy=0.0 dz=-162.0 onGround=false
+[19:19:14.412] MovePos dx=-4599.0 dy=0.0 dz=-122.0 onGround=false
+[19:19:14.536] MovePos dx=-4599.0 dy=0.0 dz=-123.0 onGround=false
+[19:19:14.754] MovePos dx=-4600.0 dy=0.0 dz=-86.0 onGround=false
+[19:19:14.913] MovePos dx=-4600.0 dy=0.0 dz=-50.0 onGround=false
+[19:19:14.958] WINDOW elapsed=1002ms packets=6 | timer(packets)=0,30 | timer(delta)=16734,51 | onGroundRatio=0,00 | verdict=NO_TIMER | SPEED_BOOST(16734,51x)
+[19:19:15.009] MovePos dx=-4856.0 dy=0.0 dz=-52.0 onGround=false
+[19:19:15.246] MovePos dx=-4856.0 dy=0.0 dz=-52.0 onGround=false
+[19:19:15.413] MovePos dx=-4856.0 dy=0.0 dz=-53.0 onGround=false
+[19:19:15.535] MovePos dx=-4600.0 dy=0.0 dz=-49.0 onGround=false
+[19:19:15.744] MovePos dx=-4600.0 dy=0.0 dz=-50.0 onGround=false
+[19:19:15.918] MovePos dx=-4601.0 dy=0.0 dz=-50.0 onGround=false
+[19:19:15.971] WINDOW elapsed=1013ms packets=6 | timer(packets)=0,30 | timer(delta)=16887,29 | onGroundRatio=0,00 | verdict=NO_TIMER | SPEED_BOOST(16887,29x)
+[19:19:16.021] MovePos dx=-4600.0 dy=0.0 dz=-49.0 onGround=false
+[19:19:16.236] MovePos dx=-4856.0 dy=0.0 dz=-53.0 onGround=false
+[19:19:16.410] MovePos dx=-3471.0 dy=0.0 dz=3397.0 onGround=false
+[19:19:16.516] MovePos dx=-3470.0 dy=0.0 dz=3396.0 onGround=false
+[19:19:16.623] MovePos dx=0.0 dy=0.0 dz=0.0 onGround=false
+[19:19:16.762] Target left view (was entityId=1594264)
+[19:19:21.482] 
+[19:19:21.482] === SESSION ENDED ===
+[19:19:21.482] Duration: 9572 ms
+[19:19:21.482] Total packets: 246
+[19:19:21.482] Total windows: 37
+[19:19:21.482] Average timer(packets)=0,288
+[19:19:21.482] Average timer(delta)=8627,962
+[19:19:21.482] Average onGroundRatio=0,264
+[19:19:21.482] Verdict: NO_TIMER | SPEED_BOOST(8627,96x) | FAKE_ONGROUND(26%)
+[19:19:21.482] =====================

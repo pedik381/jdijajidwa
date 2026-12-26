@@ -1,0 +1,11 @@
+[21:19:34.857] === PLAYER LOGGER STARTED ===
+[21:19:34.858] Target: 2999iqNoPlay
+[21:19:34.858] File: D:\user 2\Videos\betelgeuse\.\playerlogs\2999iqNoPlay_1798039174848.txt
+[21:19:34.858] Started at: 2026-12-23T21:19:34.858326800
+[21:19:34.858] =============================
+[21:19:35.497] 
+[21:19:35.497] === SESSION ENDED ===
+[21:19:35.497] Duration: 640 ms
+[21:19:35.497] Total packets: 0
+[21:19:35.497] Total windows: 0
+[21:19:35.497] =====================

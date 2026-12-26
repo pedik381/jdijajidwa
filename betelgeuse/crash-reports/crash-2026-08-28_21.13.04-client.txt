@@ -1,0 +1,180 @@
+---- Minecraft Crash Report ----
+// I let you down. Sorry :(
+
+Time: 2026-08-28 21:13:04
+Description: Ticking entity
+
+java.lang.IllegalArgumentException: Start element (9223367638808264704) is larger than end element (-9223372036854775808)
+	at it.unimi.dsi.fastutil.longs.LongAVLTreeSet$Subset.<init>(LongAVLTreeSet.java:1080)
+	at it.unimi.dsi.fastutil.longs.LongAVLTreeSet.subSet(LongAVLTreeSet.java:1047)
+	at net.minecraft.world.level.entity.EntitySectionStorage.forEachAccessibleNonEmptySection(EntitySectionStorage.java:48)
+	at net.minecraft.world.level.entity.EntitySectionStorage.getEntities(EntitySectionStorage.java:116)
+	at net.minecraft.world.level.entity.LevelEntityGetterAdapter.get(LevelEntityGetterAdapter.java:42)
+	at net.minecraft.world.level.Level.getEntities(Level.java:757)
+	at net.minecraft.world.level.EntityGetter.getEntityCollisions(EntityGetter.java:59)
+	at net.minecraft.world.level.CommonLevelAccessor.getEntityCollisions(CommonLevelAccessor.java:22)
+	at net.minecraft.world.entity.Entity.collide(Entity.java:940)
+	at net.minecraft.world.entity.Entity.move(Entity.java:660)
+	at net.minecraft.client.player.LocalPlayer.move(LocalPlayer.java:1324)
+	at net.minecraft.world.entity.LivingEntity.handleRelativeFrictionAndCalculateMovement(LivingEntity.java:2364)
+	at net.minecraft.world.entity.LivingEntity.travelInAir(LivingEntity.java:2205)
+	at net.minecraft.world.entity.LivingEntity.travel(LivingEntity.java:2196)
+	at net.minecraft.world.entity.player.Player.travel(Player.java:1467)
+	at net.minecraft.world.entity.LivingEntity.aiStep(LivingEntity.java:2783)
+	at net.minecraft.world.entity.player.Player.aiStep(Player.java:554)
+	at net.minecraft.client.player.LocalPlayer.aiStep(LocalPlayer.java:1209)
+	at net.minecraft.world.entity.LivingEntity.tick(LivingEntity.java:2467)
+	at net.minecraft.world.entity.player.Player.tick(Player.java:279)
+	at net.minecraft.client.player.AbstractClientPlayer.tick(AbstractClientPlayer.java:61)
+	at net.minecraft.client.player.LocalPlayer.tick(LocalPlayer.java:213)
+	at net.minecraft.client.multiplayer.ClientLevel.tickNonPassenger(ClientLevel.java:282)
+	at net.minecraft.world.level.Level.guardEntityTick(Level.java:529)
+	at net.minecraft.client.multiplayer.ClientLevel.lambda$4(ClientLevel.java:262)
+	at net.minecraft.world.level.entity.EntityTickList.forEach(EntityTickList.java:53)
+	at net.minecraft.client.multiplayer.ClientLevel.tickEntities(ClientLevel.java:260)
+	at net.minecraft.client.Minecraft.tick(Minecraft.java:1757)
+	at net.minecraft.client.Minecraft.runTick(Minecraft.java:1211)
+	at net.minecraft.client.Minecraft.run(Minecraft.java:850)
+	at net.minecraft.client.main.Main.main(Main.java:240)
+	at mcp.client.Start.main(Start.java:17)
+
+
+A detailed walkthrough of the error, its code path and all known details is as follows:
+---------------------------------------------------------------------------------------
+
+-- Head --
+Thread: Render thread
+Stacktrace:
+	at it.unimi.dsi.fastutil.longs.LongAVLTreeSet$Subset.<init>(LongAVLTreeSet.java:1080)
+	at it.unimi.dsi.fastutil.longs.LongAVLTreeSet.subSet(LongAVLTreeSet.java:1047)
+	at net.minecraft.world.level.entity.EntitySectionStorage.forEachAccessibleNonEmptySection(EntitySectionStorage.java:48)
+	at net.minecraft.world.level.entity.EntitySectionStorage.getEntities(EntitySectionStorage.java:116)
+	at net.minecraft.world.level.entity.LevelEntityGetterAdapter.get(LevelEntityGetterAdapter.java:42)
+	at net.minecraft.world.level.Level.getEntities(Level.java:757)
+	at net.minecraft.world.level.EntityGetter.getEntityCollisions(EntityGetter.java:59)
+	at net.minecraft.world.level.CommonLevelAccessor.getEntityCollisions(CommonLevelAccessor.java:22)
+	at net.minecraft.world.entity.Entity.collide(Entity.java:940)
+	at net.minecraft.world.entity.Entity.move(Entity.java:660)
+	at net.minecraft.client.player.LocalPlayer.move(LocalPlayer.java:1324)
+	at net.minecraft.world.entity.LivingEntity.handleRelativeFrictionAndCalculateMovement(LivingEntity.java:2364)
+	at net.minecraft.world.entity.LivingEntity.travelInAir(LivingEntity.java:2205)
+	at net.minecraft.world.entity.LivingEntity.travel(LivingEntity.java:2196)
+	at net.minecraft.world.entity.player.Player.travel(Player.java:1467)
+	at net.minecraft.world.entity.LivingEntity.aiStep(LivingEntity.java:2783)
+	at net.minecraft.world.entity.player.Player.aiStep(Player.java:554)
+	at net.minecraft.client.player.LocalPlayer.aiStep(LocalPlayer.java:1209)
+	at net.minecraft.world.entity.LivingEntity.tick(LivingEntity.java:2467)
+	at net.minecraft.world.entity.player.Player.tick(Player.java:279)
+	at net.minecraft.client.player.AbstractClientPlayer.tick(AbstractClientPlayer.java:61)
+	at net.minecraft.client.player.LocalPlayer.tick(LocalPlayer.java:213)
+	at net.minecraft.client.multiplayer.ClientLevel.tickNonPassenger(ClientLevel.java:282)
+	at net.minecraft.world.level.Level.guardEntityTick(Level.java:529)
+	at net.minecraft.client.multiplayer.ClientLevel.lambda$4(ClientLevel.java:262)
+	at net.minecraft.world.level.entity.EntityTickList.forEach(EntityTickList.java:53)
+	at net.minecraft.client.multiplayer.ClientLevel.tickEntities(ClientLevel.java:260)
+
+-- Entity being ticked --
+Details:
+	Entity Type: minecraft:player (net.minecraft.client.player.LocalPlayer)
+	Entity ID: 29913
+	Entity Name: lejeboker
+	Entity's Exact location: 17.76, 67.75, -2.83
+	Entity's Block location: World: (17,67,-3), Section: (at 1,3,13 in 1,4,-1; chunk contains blocks 16,0,-16 to 31,255,-1), Region: (0,-1; contains chunks 0,-32 to 31,-1, blocks 0,0,-512 to 511,255,-1)
+	Entity's Momentum: Infinity, -Infinity, Infinity
+	Entity's Passengers: []
+	Entity's Vehicle: null
+Stacktrace:
+	at net.minecraft.world.level.Level.guardEntityTick(Level.java:529)
+	at net.minecraft.client.multiplayer.ClientLevel.lambda$4(ClientLevel.java:262)
+	at net.minecraft.world.level.entity.EntityTickList.forEach(EntityTickList.java:53)
+	at net.minecraft.client.multiplayer.ClientLevel.tickEntities(ClientLevel.java:260)
+	at net.minecraft.client.Minecraft.tick(Minecraft.java:1757)
+	at net.minecraft.client.Minecraft.runTick(Minecraft.java:1211)
+	at net.minecraft.client.Minecraft.run(Minecraft.java:850)
+	at net.minecraft.client.main.Main.main(Main.java:240)
+	at mcp.client.Start.main(Start.java:17)
+
+-- Uptime --
+Details:
+	JVM uptime: 3032.599s
+	Wall uptime: 2960.310s
+	High-res time: 2956.826s
+	Client ticks: 56856 ticks / 2842.800s
+Stacktrace:
+	at net.minecraft.client.Minecraft.fillReport(Minecraft.java:2265)
+	at net.minecraft.client.Minecraft.emergencySaveAndCrash(Minecraft.java:914)
+	at net.minecraft.client.Minecraft.run(Minecraft.java:870)
+	at net.minecraft.client.main.Main.main(Main.java:240)
+	at mcp.client.Start.main(Start.java:17)
+
+-- Affected level --
+Details:
+	All players: 7 total; [LocalPlayer['lejeboker'/29913, l='ClientLevel', x=17.76, y=67.75, z=-2.83], RemotePlayer['egealp1234'/29920, l='ClientLevel', x=-7.74, y=66.43, z=3.58], RemotePlayer['youcefbraain'/29927, l='ClientLevel', x=-46.44, y=66.71, z=0.63], RemotePlayer['корж999'/29923, l='ClientLevel', x=1.48, y=68.86, z=48.25], RemotePlayer['L1cht_ae'/29915, l='ClientLevel', x=68.66, y=66.00, z=4.25], RemotePlayer['anomyx'/29922, l='ClientLevel', x=0.25, y=66.00, z=52.09], RemotePlayer['Notimportant582'/29924, l='ClientLevel', x=1.66, y=66.02, z=50.28]]
+	Chunk stats: 18225, 169
+	Level dimension: minecraft:overworld
+	Level spawn location: World: (0,66,-55), Section: (at 0,2,9 in 0,4,-4; chunk contains blocks 0,0,-64 to 15,255,-49), Region: (0,-1; contains chunks 0,-32 to 31,-1, blocks 0,0,-512 to 511,255,-1)
+	Level time: 238355052 game time, 26000 day time
+	Server brand: CheatBungee <- Spigot
+	Server type: Non-integrated multiplayer server
+	Tracked entity count: 26
+
+-- Last reload --
+Details:
+	Reload number: 1
+	Reload reason: initial
+	Finished: Yes
+	Packs: vanilla
+
+-- System Details --
+Details:
+	Minecraft Version: 1.21.4
+	Minecraft Version ID: 1.21.4
+	Operating System: Windows 10 (amd64) version 10.0
+	Java Version: 21.0.3, Eclipse Adoptium
+	Java VM Version: OpenJDK 64-Bit Server VM (mixed mode), Eclipse Adoptium
+	Memory: 180989064 bytes (172 MiB) / 515899392 bytes (492 MiB) up to 2103443456 bytes (2006 MiB)
+	CPUs: 8
+	Processor Vendor: GenuineIntel
+	Processor Name: Intel(R) Core(TM) i3-10100 CPU @ 3.60GHz
+	Identifier: Intel64 Family 6 Model 165 Stepping 3
+	Microarchitecture: Comet Lake
+	Frequency (GHz): 3.60
+	Number of physical packages: 1
+	Number of physical CPUs: 4
+	Number of logical CPUs: 8
+	Graphics card #0 name: Intel(R) UHD Graphics 630
+	Graphics card #0 vendor: Intel Corporation
+	Graphics card #0 VRAM (MiB): 1024.00
+	Graphics card #0 deviceId: VideoController1
+	Graphics card #0 versionInfo: 30.0.101.1273
+	Memory slot #0 capacity (MiB): 8192.00
+	Memory slot #0 clockSpeed (GHz): 2.67
+	Memory slot #0 type: DDR4
+	Virtual memory max (MiB): 15641.91
+	Virtual memory used (MiB): 10467.66
+	Swap memory total (MiB): 7620.49
+	Swap memory used (MiB): 1206.71
+	Space in storage for jna.tmpdir (MiB): <path not set>
+	Space in storage for org.lwjgl.system.SharedLibraryExtractPath (MiB): <path not set>
+	Space in storage for io.netty.native.workdir (MiB): <path not set>
+	Space in storage for java.io.tmpdir (MiB): available: 13932.51, total: 121464.98
+	Space in storage for workdir (MiB): available: 579204.38, total: 953868.00
+	JVM Flags: 1 total; -XX:+ShowCodeDetailsInExceptionMessages
+	Launched Version: mcp
+	Backend library: LWJGL version 3.3.3+5
+	Backend API: Intel(R) UHD Graphics 630 GL version 3.2.0 - Build 30.0.101.1273, Intel
+	Window size: 2560x1377
+	GFLW Platform: win32
+	GL Caps: Using framebuffer using OpenGL 3.2
+	GL debug messages: 
+	Is Modded: Very likely; Client jar signature invalidated
+	Universe: 400921fb54442d18
+	Type: Client (map_client.txt)
+	Graphics mode: fast
+	Render Distance: 5/5 chunks
+	Resource Packs: vanilla
+	Current Language: en_us
+	Locale: ru_RU
+	System encoding: Cp1251
+	File encoding: UTF-8
+	CPU: 8x Intel(R) Core(TM) i3-10100 CPU @ 3.60GHz

@@ -1,0 +1,37 @@
+{
+  "minecraft:recipes/decorations/crafting_table": {
+    "criteria": {
+      "unlock_right_away": "2026-11-07 17:38:01 +0600"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/dispenser": {
+    "criteria": {
+      "has_bow": "2026-11-07 17:38:01 +0600"
+    },
+    "done": true
+  },
+  "minecraft:adventure/adventuring_time": {
+    "criteria": {
+      "minecraft:cold_ocean": "2026-11-07 17:39:11 +0600",
+      "minecraft:forest": "2026-11-07 17:38:05 +0600",
+      "minecraft:river": "2026-11-07 17:38:50 +0600",
+      "minecraft:stony_shore": "2026-11-07 17:39:02 +0600",
+      "minecraft:plains": "2026-11-07 17:38:53 +0600"
+    },
+    "done": false
+  },
+  "minecraft:recipes/food/mushroom_stew": {
+    "criteria": {
+      "has_bowl": "2026-11-07 17:38:01 +0600"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/mojang_banner_pattern": {
+    "criteria": {
+      "has_enchanted_golden_apple": "2026-11-07 17:38:01 +0600"
+    },
+    "done": true
+  },
+  "DataVersion": 4189
+}

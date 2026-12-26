@@ -1,0 +1,50 @@
+/login 0045
+/login 0405
+/clan
+/help
+/login 0405
+/matrix
+/login 040
+/login 0405
+/leave
+/lobby
+/login 0405
+/help
+/look
+/help
+/login 0405
+/login 0406
+/login 0405
+/reg 0405 0405
+/reg 0405
+/login 0405
+/time set day
+/login 0405
+/reg 0405
+/lobby
+/warp pvp
+/pvp on
+/pvpon
+/time set day
+/time set night
+/time set 10000
+/time set 10000000
+/time set 10000
+/time set 10000000
+/time set 10000
+/weather clear
+/time set 10000
+/time set 100000000
+/time set night
+/time set 1000
+/time set 10000000
+/time set 1000
+/time set 10000000
+/time set 1000
+/time set 10000000
+/time set 1000
+/time set 10000000
+/time set 1000
+/time set 10000000
+/time set 1000
+/login 0405

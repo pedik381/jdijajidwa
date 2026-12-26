@@ -1,0 +1,22 @@
+[21:42:22.384] === PLAYER LOGGER STARTED ===
+[21:42:22.384] Target: 2999iqNoPlay
+[21:42:22.384] File: D:\user 2\Videos\betelgeuse\.\playerlogs\2999iqNoPlay_1791301342383.txt
+[21:42:22.384] Started at: 2026-10-06T21:42:22.384266600
+[21:42:22.384] =============================
+[21:42:30.946] MovePos dx=0.0 dy=0.0 dz=0.0 onGround=true
+[21:42:37.103] MovePos dx=0.0 dy=0.0 dz=0.0 onGround=true
+[21:42:37.103] WINDOW elapsed=14719ms packets=5 | timer(packets)=0,02 | timer(delta)=0,00 | onGroundRatio=1,00 | verdict=NO_TIMER | GROUNDED
+[21:42:37.103] SUMMARY(last5s) avgTimer=0,23 avgGround=0,80 verdict=NO_TIMER | FAKE_ONGROUND(80%)
+[21:42:39.969] MovePos dx=0.0 dy=0.0 dz=0.0 onGround=true
+[21:43:04.096] MovePos dx=0.0 dy=0.0 dz=0.0 onGround=true
+[21:43:10.043] MovePos dx=0.0 dy=0.0 dz=0.0 onGround=true
+[21:43:10.396] 
+[21:43:10.396] === SESSION ENDED ===
+[21:43:10.396] Duration: 48012 ms
+[21:43:10.396] Total packets: 237
+[21:43:10.396] Total windows: 30
+[21:43:10.396] Average timer(packets)=0,318
+[21:43:10.396] Average timer(delta)=2583,756
+[21:43:10.396] Average onGroundRatio=0,422
+[21:43:10.397] Verdict: NO_TIMER | SPEED_BOOST(2583,76x) | FAKE_ONGROUND(42%)
+[21:43:10.397] =====================
