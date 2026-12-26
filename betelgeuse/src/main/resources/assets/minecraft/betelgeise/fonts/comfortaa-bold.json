@@ -1,0 +1,31 @@
+{
+  "atlas": {
+    "distanceRange": 4.0,
+    "width": 512.0,
+    "height": 512.0
+  },
+  "metrics": {
+    "lineHeight": 1.2,
+    "ascender": 0.9,
+    "descender": -0.2
+  },
+  "glyphs": [
+    {
+      "unicode": 97,
+      "advance": 0.55,
+      "planeBounds": {
+        "left": 0.0,
+        "top": 0.7,
+        "right": 0.5,
+        "bottom": 0.0
+      },
+      "atlasBounds": {
+        "left": 10.0,
+        "top": 10.0,
+        "right": 30.0,
+        "bottom": 30.0
+      }
+    }
+  ],
+  "kerning": []
+}

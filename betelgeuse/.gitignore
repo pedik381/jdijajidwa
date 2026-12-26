@@ -1,8 +1,6 @@
 .gradle
 build/
 
-src/*
-
 #Run files
 runclient
 
